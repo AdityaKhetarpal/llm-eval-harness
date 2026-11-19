@@ -8,6 +8,7 @@ import Nav from "@/components/Nav";
 import SmoothScroll from "@/components/SmoothScroll";
 import Tour from "@/components/Tour";
 import { REPO, site } from "@/lib/data";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const ONE_LINER =
   "Open-source LLM eval harness: test an AI app on a fixed question set, block regressions in CI, and check that your AI judge agrees with humans.";
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </span>
           </div>
         </footer>
+        <SpeedInsights />
       </body>
     </html>
   );
