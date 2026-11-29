@@ -5,6 +5,9 @@ import { Verdict } from "@/components/Verdict";
 import GateHero, { type Cell } from "@/components/GateHero";
 import { REPO, calibrationsBySet, kappaWords, modelName, pct, site, worstChange } from "@/lib/data";
 
+// The home page is the canonical address for "/" (each page sets its own)
+export const metadata = { alternates: { canonical: "/" } };
+
 export default function Home() {
   const worst = worstChange();
   const blocked = site.comparisons.filter((c) => c.verdict === "FAIL").length;

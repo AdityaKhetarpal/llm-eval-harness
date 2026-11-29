@@ -5,7 +5,7 @@ import { Verdict } from "@/components/Verdict";
 import { REPO, calibrationsBySet, kappaWords, modelName, pct } from "@/lib/data";
 import type { Calibration } from "@/lib/types";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = { alternates: { canonical: "/judge" },
   title: "Judge check",
   description: "How often does a small AI judge agree with human graders and with execution results?",
 };

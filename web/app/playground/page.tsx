@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Playground from "@/components/Playground";
 
-export const metadata: Metadata = { title: "Playground", description: "Try Evalgate's checks on your own answers, in the browser." };
+export const metadata: Metadata = { alternates: { canonical: "/playground" }, title: "Playground", description: "Try Evalgate's checks on your own answers, in the browser." };
 
 export default function PlaygroundPage() {
   return (

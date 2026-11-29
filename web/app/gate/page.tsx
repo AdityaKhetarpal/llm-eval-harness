@@ -4,7 +4,7 @@ import Code from "@/components/Code";
 import GateView from "@/components/GateView";
 import { pct, site, worstChange } from "@/lib/data";
 
-export const metadata: Metadata = { title: "The gate", description: "Three real changes to a support chatbot and what the Evalgate gate decided." };
+export const metadata: Metadata = { alternates: { canonical: "/gate" }, title: "The gate", description: "Three real changes to a support chatbot and what the Evalgate gate decided." };
 
 export default function GatePage() {
   const worst = worstChange();

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Code from "@/components/Code";
 import { REPO } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Docs", description: "Install Evalgate, write a suite, gate it in CI and calibrate an AI judge." };
+export const metadata: Metadata = { alternates: { canonical: "/docs" }, title: "Docs", description: "Install Evalgate, write a suite, gate it in CI and calibrate an AI judge." };
 
 const CHECKS: [string, string, string][] = [
   ["exact", "Answer equals expected (case and spaces ignored). A list means any of them.", "ignore_case, ignore_punctuation"],

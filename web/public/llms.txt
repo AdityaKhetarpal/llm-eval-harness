@@ -1,0 +1,21 @@
+# Evalgate
+
+> Open-source LLM eval harness: test an AI app on a fixed question set, block regressions in CI, and check that your AI judge agrees with humans.
+
+Built by Aditya Khetarpal (portfolio: https://adityakhetarpal.vercel.app). Source code: https://github.com/AdityaKhetarpal/llm-eval-harness
+
+## Pages
+
+- [Home](https://evalgate-ak.vercel.app/): What Evalgate does and the latest gate result
+- [The gate](https://evalgate-ak.vercel.app/gate): Three real changes to a support chatbot and what the gate decided
+- [Answers](https://evalgate-ak.vercel.app/runs): Every answer from every version of the demo bot, with each check's result
+- [Judge check](https://evalgate-ak.vercel.app/judge): How closely the AI judge agrees with human grades
+- [The bot](https://evalgate-ak.vercel.app/bot): The demo store policy, prompts and four bot versions
+- [Playground](https://evalgate-ak.vercel.app/playground): Try Evalgate's checks on your own answers in the browser
+- [Docs](https://evalgate-ak.vercel.app/docs): Install, write a suite, gate it in CI and calibrate an AI judge
+
+## About the author
+
+- [Aditya Khetarpal, portfolio](https://adityakhetarpal.vercel.app): data, business and AI analyst projects
+- [GitHub](https://github.com/AdityaKhetarpal)
+- [LinkedIn](https://www.linkedin.com/in/adityakhetarpal)

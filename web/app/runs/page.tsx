@@ -3,7 +3,7 @@ import Link from "next/link";
 import RunExplorer from "@/components/RunExplorer";
 import { pct, site } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Answers", description: "Every answer from every version of the demo support bot, with each check's result." };
+export const metadata: Metadata = { alternates: { canonical: "/runs" }, title: "Answers", description: "Every answer from every version of the demo support bot, with each check's result." };
 
 export default function RunsPage() {
   return (

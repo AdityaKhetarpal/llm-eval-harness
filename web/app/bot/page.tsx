@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { modelName, pct, promptName, site } from "@/lib/data";
 
-export const metadata: Metadata = { title: "The bot", description: "The made-up store policy, the prompts and the four versions of the demo support bot." };
+export const metadata: Metadata = { alternates: { canonical: "/bot" }, title: "The bot", description: "The made-up store policy, the prompts and the four versions of the demo support bot." };
 
 export default function BotPage() {
   return (
